@@ -37,13 +37,6 @@
     text-decoration: underline;
   }
 
-  nav .btn {
-    background-color: #f46b45;
-    color: #fff;
-    padding: 8px 14px;
-    border-radius: 6px;
-  }
-
   .navbar-brand img {
     height: 50px;
   }
