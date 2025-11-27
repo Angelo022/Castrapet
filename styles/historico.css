@@ -13,6 +13,7 @@ body {
   min-height: 100vh;
 }
 
+
 header {
   background-color: #3ec7c7;
   display: flex;
@@ -26,10 +27,16 @@ header {
   margin-top: 50px;
 }
 
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
 nav a {
   color: #fff;
   text-decoration: none;
-  margin: 0 10px;
   font-weight: 500;
 }
 
@@ -42,8 +49,6 @@ main {
   text-align: center;
   padding: 40px 20px;
 }
-
-
 
 .buttons {
   margin: 20px 0;
@@ -97,5 +102,63 @@ footer {
   position: fixed;
   bottom: 0;
   width: 100%;
-  height: auto;
+}
+
+
+@media (max-width: 900px) {
+  header {
+    padding: 10px 20px;
+  }
+
+  .logo {
+    margin-top: 20px;
+  }
+
+  .buttons button {
+    margin: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .agenda-box {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  footer {
+    position: relative;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 10px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  .buttons button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .agenda-box {
+    padding: 15px;
+  }
 }
