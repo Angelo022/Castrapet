@@ -13,6 +13,10 @@ body {
     min-height: 100vh;
 }
 
+/* --------------------------- */
+/* CABEÇALHO (PADRÃO GLOBAL)   */
+/* --------------------------- */
+
 header {
     background-color: #3ec7c7;
     display: flex;
@@ -26,6 +30,13 @@ header {
     margin-top: 50px;
 }
 
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
 nav a {
     color: #fff;
     text-decoration: none;
@@ -37,12 +48,17 @@ nav a.active {
     text-decoration: underline;
 }
 
+/* --------------------------- */
+/* CONTEÚDO                    */
+/* --------------------------- */
+
 .pet-wrapper {
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-top: 20px;
+    padding: 20px;
 }
 
 .titulo-pet {
@@ -53,7 +69,7 @@ nav a.active {
 
 .pet-container {
     background: #f8f8f8;
-    width: 1000%;
+    width: 100%;
     max-width: 1000px;
     padding: 50px;
     border-radius: 20px;
@@ -65,12 +81,12 @@ nav a.active {
 
 .pet-foto {
     text-align: center;
-    width: 120px;
+    width: 140px;
 }
 
 .pet-foto img {
-    width: 100px;
-    height: 100px;
+    width: 110px;
+    height: 110px;
     object-fit: cover;
     border-radius: 50%;
 }
@@ -101,10 +117,6 @@ nav a.active {
     max-width: 120px;
 }
 
-.campo.full {
-    flex: 1;
-}
-
 label {
     font-size: 14px;
     font-weight: 600;
@@ -129,6 +141,9 @@ select {
     margin-top: 10px;
 }
 
+/* --------------------------- */
+/* FOOTER                      */
+/* --------------------------- */
 
 footer {
     background-color: #3cc3c9;
@@ -138,5 +153,69 @@ footer {
     position: fixed;
     bottom: 0;
     width: 100%;
-    height: auto;
+}
+
+/* --------------------------- */
+/* RESPONSIVIDADE              */
+/* --------------------------- */
+
+@media (max-width: 900px) {
+    header {
+        padding: 10px 20px;
+    }
+
+    .logo {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .pet-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .linha {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .campo.small {
+        max-width: 100%;
+    }
+
+    footer {
+        position: relative;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px;
+    }
+
+    .titulo-pet {
+        font-size: 22px;
+    }
+
+    .pet-container {
+        padding: 20px;
+    }
+
+    .pet-foto img {
+        width: 90px;
+        height: 90px;
+    }
 }
